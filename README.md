@@ -1,16 +1,21 @@
-## Hi there 👋
+# 77 Studio — Small, Verifiable Fixes & Automations
 
-<!--
-**bugfix77/bugfix77** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+We fix bugs and automate repetitive work for small teams and sellers.
+Every delivery ships with tests and a plain-language explanation, so you can verify the work yourself.
 
-Here are some ideas to get you started:
+## What we do
+- **Bug fixing** (Python / JavaScript): reproduce first, fix, prove it with tests
+- **Data cleaning**: messy Excel/CSV in, clean report out, every change logged
+- **Automation scripts**: batch processing, report generation, API glue
+- **Monthly maintenance**: health-check report + small fixes every month
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Portfolio (all runnable, all tested)
+- `demo_cart.py` — e-commerce cart: shared-state leak, float-money drift, phantom pagination page
+- `demo_data_clean.py` — messy sales CSV to trustworthy daily revenue
+- `demo_weekly_sales.py` — weekly sales summary for e-commerce sellers
+- `demo_maintenance_report.py` — monthly project health-check report generator
+
+## How we work
+Fixed price agreed up front. Delivery includes the code, the test that caught the bug, and a root-cause note. No homework, no cheating tools, no unauthorized scraping.
+
+Contact: via the platform where you found us.
