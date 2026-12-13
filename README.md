@@ -19,7 +19,18 @@ Every delivery ships with tests and a plain-language explanation, so you can ver
 
 Our open library now includes 30 free Python utilities for data, files, text, images, and automation, each shipped with tests and examples: https://github.com/bugfix77/free-tools
 
+## Free tools (30, all tested)
+A growing collection of small, free utilities for office and e-commerce work — CSV cleaning, weekly sales reports, batch renaming, PDF/image tools, data validation, and more. Every tool ships with tests you can run yourself.
+
+- Free tools collection: https://github.com/bugfix77/free-tools
+- This portfolio (runnable samples): https://github.com/bugfix77/bugfix-portfolio
+
 ## How we work
 Fixed price agreed up front. Delivery includes the code, the test that caught the bug, and a root-cause note. No homework, no cheating tools, no unauthorized scraping.
+
+## Where to hire us
+- GitHub: https://github.com/bugfix77
+- Fiverr: @nanteerwang (seller verification in progress; Gigs go live right after)
+- Contra: profile and services live, open for inquiries (public link to be added here once confirmed)
 
 Contact: via the platform where you found us.
