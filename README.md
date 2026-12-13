@@ -31,6 +31,6 @@ Fixed price agreed up front. Delivery includes the code, the test that caught th
 ## Where to hire us
 - GitHub: https://github.com/bugfix77
 - Fiverr: @nanteerwang (seller verification in progress; Gigs go live right after)
-- Contra: profile and services live, open for inquiries (public link to be added here once confirmed)
+- Contra: https://contra.com/seven_alex_y0hbvqcw (profile and services live, open for inquiries)
 
 Contact: via the platform where you found us.
