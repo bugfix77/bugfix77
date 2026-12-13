@@ -34,3 +34,14 @@ Fixed price agreed up front. Delivery includes the code, the test that caught th
 - Contra: https://contra.com/seven_alex_y0hbvqcw (profile and services live, open for inquiries)
 
 Contact: via the platform where you found us.
+
+## Products & Services
+
+77 Studio products are **Pay What You Want** (minimum $9, suggested $19):
+
+- [Ko-fi shop](https://ko-fi.com/77studio)
+- [Data Toolkit on Ko-fi](https://ko-fi.com/s/b3872457e6)
+- [SEO Toolkit on Ko-fi](https://ko-fi.com/s/9c62c50fd6)
+
+
+
